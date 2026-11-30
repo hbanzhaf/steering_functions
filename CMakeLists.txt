@@ -1,10 +1,10 @@
-cmake_minimum_required(VERSION 3.0.2)
+cmake_minimum_required(VERSION 3.20)
 project(steering_functions)
 
 set(PROJECT_VERSION 0.3.0)
 
 ## Build with ROS 1 by default, if it is available
-if($ENV{ROS_VERSION} EQUAL 1)
+if("$ENV{ROS_VERSION}" STREQUAL "1")
     option(BUILD_WITH_ROS "Build with ROS 1 support" ON)
 else()
     option(BUILD_WITH_ROS "Build with ROS 1 support" OFF)
